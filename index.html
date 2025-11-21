@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SafeHer - Women's Safety & Location Sharing</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <h1>SafeHer</h1>
+    <p>Real-time location sharing for women's safety</p>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- Location Status -->
+      <div class="status-card" id="locationStatus">
+        <h3>Location Status</h3>
+        <p id="statusText">Click "Share Location" to begin</p>
+        <button id="shareBtn" class="btn-primary">Share My Location</button>
+        <button id="stopBtn" class="btn-danger" disabled>Stop Sharing</button>
+      </div>
+
+      <!-- Emergency SOS -->
+      <div class="sos-card">
+        <h3>Emergency Alert</h3>
+        <button id="sosBtn" class="btn-sos">SEND SOS NOW</button>
+        <p class="note">This will alert all trusted contacts + police instantly</p>
+      </div>
+
+      <!-- Map View -->
+      <div class="map-container">
+        <h3>Live Location Map</h3>
+        <div id="map"></div>
+      </div>
+
+      <!-- Trusted Contacts -->
+      <div class="contacts-card">
+        <h3>Trusted Contacts</h3>
+        <ul id="contactsList"></ul>
+        <p>mom:+91 9892914680</p>
+        <p>dad:+91 7678018950</p>
+        <p>sissy:+91 9892763945</p>
+        <button id="addContactBtn" class="btn-secondary">+ Add Contact</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Made for women's safety | Stay Safe, Stay Strong</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="script.js"></script>
+</body>
+</html>
